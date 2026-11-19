@@ -20,7 +20,7 @@
 
 - 🎓 경기대학교 AI컴퓨터공학부 컴퓨터공학과
 - 🔭 지금 하는 것: 모델 학습부터 서빙까지 이어지는 파이프라인 설계
-- 🌱 배우는 것: Google Professional ML Engineer, MLOps
+- 🌱 배우는 것: MLOps
 - 🎯 관심: 백엔드 아키텍처 설계, AI 서비스 서빙
 - 🔍 강점: 왜 그 구조여야 하는지 근거를 남기며 설계하는 것
 
@@ -43,13 +43,27 @@
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat&logo=postgresql)
 ![MySQL](https://img.shields.io/badge/MySQL-000?style=flat&logo=mysql)
+![Neo4j](https://img.shields.io/badge/Neo4j-000?style=flat&logo=neo4j)
 
 **Cloud & Infra**
 
 ![GCP](https://img.shields.io/badge/Google_Cloud-000?style=flat&logo=googlecloud)
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-000?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-000?style=flat&logo=docker)
 ![Linux](https://img.shields.io/badge/Linux-000?style=flat&logo=linux)
 ![Git](https://img.shields.io/badge/Git-000?style=flat&logo=git)
+
+---
+
+## Experience
+
+### ☁️ Bespin Global — 일경험 인턴
+`2026.09.28 - 2026.11.12`
+
+- 보험 약관 RAG 파이프라인 설계 · 구현 (파싱 · 청킹 · 하이브리드 검색 · Neo4j 온톨로지)
+- 상담 질문 도메인 분류 프롬프트 설계
+
+<sub>Python · pdfplumber · AWS Bedrock · Qwen · Chroma · Neo4j · Streamlit</sub>
 
 ---
 
@@ -108,6 +122,8 @@ BFF와 Core를 분리한 백엔드 아키텍처를 설계하고, JWT · Device T
 
 ## Awards & Certifications
 
+**Awards**
+
 | 상훈 | 수여기관 | 일자 |
 |---|---|---|
 | AI Entrepreneurship Program 발표 2위 | UC San Diego Qualcomm Institute | 2026.07 |
@@ -116,7 +132,17 @@ BFF와 Core를 분리한 백엔드 아키텍처를 설계하고, JWT · Device T
 | 기초캡스톤디자인 은상 | 경기대학교 SW중심대학사업단 | 2025.07 |
 | 우수 발표 논문상 | 한국인공지능융합기술학회 | 2025.05 |
 
-**Certifications** 정보처리기사 · SQLD · 리눅스마스터 2급 · TOPCIT 수준 4 · TOEIC 785
+**Certifications**
+
+| 자격증 | 발급기관 | 일자 |
+|---|---|---|
+| TOPCIT 수준 4 (720점) | 정보통신기획평가원 | 2026.10 |
+| Google Cloud Professional Machine Learning Engineer | Google Cloud | 2026.08 |
+| 정보처리기사 | 한국산업인력공단 | 2026.06 |
+| 리눅스마스터 2급 | 한국정보통신진흥협회 | 2025.10 |
+| SQL개발자 (SQLD) | 한국데이터산업진흥원 | 2024.09 |
+
+**Language** TOEIC 785 (2026.02) · TOEIC Speaking IH (2026.09)
 
 ---
 
