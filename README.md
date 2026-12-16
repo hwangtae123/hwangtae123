@@ -1,5 +1,5 @@
 <!-- 프로필 헤더 -->
-<h1 align="center">TaeYeon Hwang</h1>
+<h1 align="center">Taeyeon Hwang</h1>
 <p align="center">
   <b>Backend &amp; AI Engineer</b><br/>
   <sub>Spring Boot · FastAPI · JPA · PostgreSQL · MySQL · Python</sub>
