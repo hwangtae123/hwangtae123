@@ -159,4 +159,4 @@ BFF와 Core를 분리한 백엔드 아키텍처를 설계하고, JWT · Device T
 
 ## Contact
 
-📧 ty5321@naver.com
+📧 hty601@gmail.com
