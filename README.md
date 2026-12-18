@@ -126,7 +126,7 @@ BFF와 Core를 분리한 백엔드 아키텍처를 설계하고, JWT · Device T
 
 | 상훈 | 수여기관 | 일자 |
 |---|---|---|
-| AI Entrepreneurship Program 발표 2위 | UC San Diego Qualcomm Institute | 2026.07 |
+| AI Entrepreneurship Program 2위 | UC San Diego Qualcomm Institute | 2026.07 |
 | 심화캡스톤디자인 우수상 | 경기대학교 SW중심대학사업단 | 2026.07 |
 | 우수논문상 | 한국정보기술학회 | 2026.06 |
 | 기초캡스톤디자인 은상 | 경기대학교 SW중심대학사업단 | 2025.07 |
@@ -136,6 +136,7 @@ BFF와 Core를 분리한 백엔드 아키텍처를 설계하고, JWT · Device T
 
 | 자격증 | 발급기관 | 일자 |
 |---|---|---|
+| 빅데이터분석기사 | 한국데이터산업진흥원 | 2026.12 |
 | TOPCIT 수준 4 (720점) | 정보통신기획평가원 | 2026.10 |
 | Google Cloud Professional Machine Learning Engineer | Google Cloud | 2026.08 |
 | 정보처리기사 | 한국산업인력공단 | 2026.06 |
